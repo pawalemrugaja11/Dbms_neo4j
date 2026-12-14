@@ -1,0 +1,5 @@
+Find all books borrowed by Emma
+
+
+MATCH (m:Member {name: 'Emma'})-[:BORROWED]->(b:Book)
+RETURN b.title, b.genre;

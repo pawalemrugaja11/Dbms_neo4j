@@ -1,0 +1,6 @@
+MATCH (e:Member {name: 'Emma'}),
+(h:Book {title: 'Harry Potter'}),
+(t:Book {title: 'The Hobbit'})
+CREATE
+(e)-[:BORROWED {borrow_date: date('2025-05-01')}]->(h),
+(e)-[:BORROWED {borrow_date: date('2025-05-05')}]->(t);

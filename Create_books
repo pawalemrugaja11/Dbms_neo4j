@@ -1,0 +1,4 @@
+CREATE
+(:Book {title: 'Harry Potter', genre: 'Fantasy'}),
+(:Book {title: 'Lord of the Rings', genre: 'Adventure'}),
+(:Book {title: 'The Hobbit', genre: 'Fantasy'});

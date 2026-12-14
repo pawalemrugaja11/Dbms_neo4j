@@ -1,0 +1,4 @@
+MATCH (m:Member)-[r:BORROWED]->(b:Book)
+WITH b, COUNT(r) AS total
+WHERE total > 1
+RETURN b.title, total;

@@ -1,0 +1,5 @@
+CREATE
+(:Member {name: 'Emma', joining_date: date('2025-01-10')}),
+(:Member {name: 'Jack', joining_date: date('2025-02-15')}),
+(:Member {name: 'Sophie', joining_date: date('2025-03-20')}),
+(:Member {name: 'David', joining_date: date('2025-04-05')});

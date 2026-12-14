@@ -1,0 +1,6 @@
+MATCH (m:Member)-[r:BORROWED]->(b:Book)
+WITH b, m, r
+ORDER BY r.borrow_date DESC
+WITH b, COLLECT(m)[0] AS borrower,
+     COLLECT(r.borrow_date)[0] AS date
+RETURN b.title, borrower.name, date;
